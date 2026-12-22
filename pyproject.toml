@@ -5,8 +5,8 @@ description     = "Official Python SDK for Vemetric"
 readme          = "README.md"
 authors         = [{ name="Vemetric", email="info@vemetric.com" }]
 license         = { text = "MIT" }
-requires-python = ">=3.9"
-dependencies    = ["requests>=2.27"]
+requires-python = ">=3.10"
+dependencies    = ["requests>=2.33.0"]
 
 [project.urls]
 Homepage    = "https://vemetric.com"
@@ -19,8 +19,8 @@ build-backend = "hatchling.build"
 
 [project.optional-dependencies]
 test = [
-    "pytest>=7.0",
-    "requests-mock>=1.11",
+    "pytest>=8.0",
+    "requests-mock>=1.12.1",
 ]
 
 [tool.hatch.build.targets.wheel]
